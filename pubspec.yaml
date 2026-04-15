@@ -1,0 +1,32 @@
+name: kaybolan_ve_bulunan_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  uuid: ^4.3.3
+  image_picker: ^1.1.0
+  cupertino_icons: ^1.0.8
+  crypto: ^3.0.7
+  http: ^1.6.0
+  shared_preferences: ^2.5.3
+  supabase_flutter: ^2.12.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png

@@ -1,0 +1,103 @@
+https://supabase.com/dashboard/new/zdcogxylnfyzlukcbxgq
+Msbguv.12345!!!!!
+kaybolan_ve_bulunan_app_v2
+
+Sonra uygulamada şu bilgilerle giriş yap:
+
+E-posta: admin@kayip.com
+Şifre: admin123
+
+
+
+servisi yeniden başlatmak için:
+ sudo systemctl start kayip_api
+
+flutter run -d chrome
+
+başlatmak için
+
+
+
+
+pi tarafında kayıt olan mail adresini vreri tabanından silmek için
+Önce kimleri sileceğini gör:
+
+sqlite3 ~/kayip_api/kayipvebulunan.db "SELECT id, email, isVerified FROM users WHERE isVerified=0;"
+
+
+Onayladıktan sonra sil:
+
+sqlite3 ~/kayip_api/kayipvebulunan.db "DELETE FROM users WHERE isVerified=0;"
+
+
+Belirli bir mail adresini silmek istiyorsan:
+
+sqlite3 ~/kayip_api/kayipvebulunan.db "DELETE FROM users WHERE email='silinecek@gmail.com';"
+
+
+
+API verisi tamamen doğru — type: "lost", status: "approved". Sorun Flutter'ın eski build'i kullanması. Terminalde tam temizlik yapalım:
+
+flutter clean
+flutter pub get
+flutter run -d chrome
+
+
+kayip-api nin kodu
+ozkx odeh uuqw rgyq
+
+
+
+
+Mantıklı. Pi terminalinde şunu çalıştır:
+cp -r ~/kayip_api ~/kayip_api_yedek_$(date +%Y%m%d)
+
+Bu komut kayip_api_yedek_20260414 gibi tarihli bir klasör oluşturur. Kontrol etmek için:
+ls ~
+
+kayip_api_yedek_20260414 klasörünü görürsen yedek tamam.
+
+Ayrıca veritabanını da ayrıca yedeklemek istersen:
+cp ~/kayip_api/kayipvebulunan.db ~/kayipvebulunan_yedek_$(date +%Y%m%d).db
+
+
+
+
+şey bu haliyle çalışırken bir değişiklik olmayaca sanırsam hem dışardan erişim sağlanabilecek hemde local olarak çalışabilinice doğrumu anlıorum
+
+Kiro
+Evet, tam doğru anladın.
+
+Cloudflare Tunnel, Pi'deki mevcut uvicorn sunucusunun önüne oturuyor. main.py'de hiçbir değişiklik olmayacak.
+
+Dışarıdan kullanıcı → Cloudflare URL → Pi'deki uvicorn → SQLite DB
+Yerel kullanıcı     → 192.168.0.26:8000 → Pi'deki uvicorn → SQLite DB
+
+
+İkisi de aynı sunucuya, aynı veritabanına bağlanıyor. Tek fark Flutter uygulamasındaki baseUrl'i 192.168.0.26:8000 yerine Cloudflare URL'iyle değiştirmen — o kadar.
+
+Hazır olduğunda Pi'de kuruluma başlayabiliriz.
+
+kurdum 
+https://sales-learners-miscellaneous-disciplinary.trycloudflare.com
+
+bu alttaki eski adres yukarıdaki yeni adres
+https://elimination-cube-paintings-elephant.trycloudflare.com
+
+
+Şimdi AppConfig.dart'ı güncelliyorum:
+
+5066 7380
+7554 6787
+8359 4657
+0070 9778
+6215 1615
+3675 1372
+0490 7295
+8335 3856
+2727 7357
+3502 7739
+
+
+
+hvpj qhwz feoe wkid
